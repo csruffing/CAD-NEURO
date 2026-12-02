@@ -1,0 +1,6 @@
+*.env
+*.tsv
+*.tsv.gz
+*.sumstats.gz
+*.mat
+results/
